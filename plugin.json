@@ -1,0 +1,17 @@
+{
+  "name": "tst-postmortem-blameless-5whys",
+  "displayName": "Writing Blameless Incident Postmortems with 5-Whys and Action Items (Viết báo cáo sự cố không đổ lỗi với 5-Whys và hành động khắc phục)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tst-postmortem-blameless-5whys",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Writing Blameless Incident Postmortems with 5-Whys and Action Items | Viết báo cáo sự cố không đổ lỗi với 5-Whys và hành động khắc phục - Xây dựng báo cáo hậu kiểm sự cố có cấu trúc",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply tst-postmortem-blameless-5whys (Viết báo cáo sự cố không đổ lỗi với 5-Whys và hành động khắc phục) to my current task",
+    "Validate inputs and checklist for tst-postmortem-blameless-5whys"
+  ]
+}
